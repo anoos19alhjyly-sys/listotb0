@@ -1,0 +1,14 @@
+LISTOTB — VERCEL HOMEPAGE FIX
+
+This ZIP is flattened: index.html and vercel.json are at the ZIP root.
+
+Deploy on Vercel:
+1. Extract this ZIP.
+2. Upload/commit ALL extracted contents directly into the GitHub repository root. Do not upload the containing folder as a nested directory.
+3. In Vercel Project Settings → Build & Development Settings: Framework Preset = Other; Root Directory = ./; Build Command = empty; Output Directory = .
+4. Redeploy with Clear Build Cache enabled.
+5. Test https://www.listotb.com/ in a private/incognito window.
+
+The Vercel config explicitly maps only / to /index.html. Existing logo artwork and favicon artwork are preserved; the homepage now loads the logo from /assets/logo-mark.png and the favicon from /assets/favicon.svg. The old CharacterTest homepage links have been replaced with https://www.blueapks.com/.
+
+Note: app.php is a PHP file and does not execute on Vercel's static hosting. This package fixes the homepage routing; dynamic /app/<slug>/ PHP routes require a PHP-capable host or conversion to static pages/serverless functions.

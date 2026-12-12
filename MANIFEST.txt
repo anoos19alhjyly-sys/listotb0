@@ -1,0 +1,11 @@
+Listotb updated package manifest
+
+Total files: 83
+Comparison pages: 50
+Dedicated app profiles (dynamic URLs): 152
+Editorial guides: 10
+Website profiles: 5 plus directory
+Legal and information pages: About, Privacy, Terms
+Sitemap URLs: 223 (existing URLs preserved; duplicates omitted)
+
+Key files: index.html, apps/index.html, app.php, apps.json, robots.txt, sitemap.xml, .htaccess, assets/

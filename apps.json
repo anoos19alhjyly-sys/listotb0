@@ -1,0 +1,5581 @@
+{
+  "1password": {
+    "slug": "1password",
+    "name": "1Password",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-1password",
+        "title": "1Password / LastPass",
+        "category": "Storage & Sync",
+        "subjects": [
+          "1Password",
+          "LastPass"
+        ],
+        "alternatives": [
+          {
+            "name": "Bitwarden",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "KeePassXC",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "LastPass",
+      "Bitwarden",
+      "KeePassXC"
+    ]
+  },
+  "7-zip": {
+    "slug": "7-zip",
+    "name": "7-Zip",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-winrar",
+        "title": "WinRAR",
+        "category": "Security & Utilities",
+        "subjects": [
+          "WinRAR"
+        ],
+        "alternatives": [
+          {
+            "name": "7-Zip",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WinRAR"
+    ]
+  },
+  "ableton": {
+    "slug": "ableton",
+    "name": "Ableton",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-fl-studio",
+        "title": "FL Studio / Ableton",
+        "category": "Video & Audio",
+        "subjects": [
+          "FL Studio",
+          "Ableton"
+        ],
+        "alternatives": [
+          {
+            "name": "LMMS",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "FL Studio",
+      "LMMS"
+    ]
+  },
+  "activepieces": {
+    "slug": "activepieces",
+    "name": "Activepieces",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zapier",
+        "title": "Zapier",
+        "category": "AI & Automation",
+        "subjects": [
+          "Zapier"
+        ],
+        "alternatives": [
+          {
+            "name": "n8n",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Activepieces",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zapier",
+      "n8n"
+    ]
+  },
+  "adobe-acrobat-pro": {
+    "slug": "adobe-acrobat-pro",
+    "name": "Adobe Acrobat Pro",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-adobe-acrobat",
+        "title": "Adobe Acrobat Pro",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Adobe Acrobat Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "PDF24",
+            "status": "Offline"
+          },
+          {
+            "name": "Okular",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "PDF24",
+      "Okular"
+    ]
+  },
+  "adobe-illustrator": {
+    "slug": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-illustrator",
+        "title": "Adobe Illustrator",
+        "category": "Design",
+        "subjects": [
+          "Adobe Illustrator"
+        ],
+        "alternatives": [
+          {
+            "name": "Inkscape",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Inkscape"
+    ]
+  },
+  "adobe-premiere-pro": {
+    "slug": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-premiere-pro",
+        "title": "Adobe Premiere Pro",
+        "category": "Video & Audio",
+        "subjects": [
+          "Adobe Premiere Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Resolve",
+            "status": "Offline"
+          },
+          {
+            "name": "Kdenlive",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Shotcut",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "DaVinci Resolve",
+      "Kdenlive",
+      "Shotcut"
+    ]
+  },
+  "affine": {
+    "slug": "affine",
+    "name": "AFFiNE",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-notion",
+        "title": "Notion",
+        "category": "Productivity",
+        "subjects": [
+          "Notion"
+        ],
+        "alternatives": [
+          {
+            "name": "Obsidian",
+            "status": "Offline"
+          },
+          {
+            "name": "AppFlowy",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "AFFiNE",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Notion",
+      "Obsidian",
+      "AppFlowy"
+    ]
+  },
+  "after-effects": {
+    "slug": "after-effects",
+    "name": "After Effects",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-after-effects",
+        "title": "After Effects / CapCut",
+        "category": "Video & Audio",
+        "subjects": [
+          "After Effects",
+          "CapCut"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Fusion",
+            "status": "Offline"
+          },
+          {
+            "name": "Blender",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "CapCut",
+      "DaVinci Fusion",
+      "Blender"
+    ]
+  },
+  "airtable": {
+    "slug": "airtable",
+    "name": "Airtable",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-airtable",
+        "title": "Airtable",
+        "category": "Business",
+        "subjects": [
+          "Airtable"
+        ],
+        "alternatives": [
+          {
+            "name": "NocoDB",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Baserow",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "NocoDB",
+      "Baserow"
+    ]
+  },
+  "appflowy": {
+    "slug": "appflowy",
+    "name": "AppFlowy",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-notion",
+        "title": "Notion",
+        "category": "Productivity",
+        "subjects": [
+          "Notion"
+        ],
+        "alternatives": [
+          {
+            "name": "Obsidian",
+            "status": "Offline"
+          },
+          {
+            "name": "AppFlowy",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "AFFiNE",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Notion",
+      "Obsidian",
+      "AFFiNE"
+    ]
+  },
+  "asana": {
+    "slug": "asana",
+    "name": "Asana",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-trello",
+        "title": "Trello / Asana",
+        "category": "Productivity",
+        "subjects": [
+          "Trello",
+          "Asana"
+        ],
+        "alternatives": [
+          {
+            "name": "Focalboard",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Wekan",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Trello",
+      "Focalboard",
+      "Wekan"
+    ]
+  },
+  "audacity": {
+    "slug": "audacity",
+    "name": "Audacity",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-audacity",
+        "title": "Audacity",
+        "category": "Video & Audio",
+        "subjects": [
+          "Audacity"
+        ],
+        "alternatives": [
+          {
+            "name": "Tenacity",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Reaper",
+            "status": "Paid · Trial available"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Tenacity",
+      "Reaper"
+    ]
+  },
+  "baserow": {
+    "slug": "baserow",
+    "name": "Baserow",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-airtable",
+        "title": "Airtable",
+        "category": "Business",
+        "subjects": [
+          "Airtable"
+        ],
+        "alternatives": [
+          {
+            "name": "NocoDB",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Baserow",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Airtable",
+      "NocoDB"
+    ]
+  },
+  "bigbluebutton": {
+    "slug": "bigbluebutton",
+    "name": "BigBlueButton",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zoom",
+        "title": "Zoom / Google Meet",
+        "category": "Communication",
+        "subjects": [
+          "Zoom",
+          "Google Meet"
+        ],
+        "alternatives": [
+          {
+            "name": "Jitsi Meet",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "BigBlueButton",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zoom",
+      "Google Meet",
+      "Jitsi Meet"
+    ]
+  },
+  "bitwarden": {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-1password",
+        "title": "1Password / LastPass",
+        "category": "Storage & Sync",
+        "subjects": [
+          "1Password",
+          "LastPass"
+        ],
+        "alternatives": [
+          {
+            "name": "Bitwarden",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "KeePassXC",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "1Password",
+      "LastPass",
+      "KeePassXC"
+    ]
+  },
+  "bleachbit": {
+    "slug": "bleachbit",
+    "name": "BleachBit",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-ccleaner",
+        "title": "CleanMyMac / CCleaner",
+        "category": "Security & Utilities",
+        "subjects": [
+          "CleanMyMac",
+          "CCleaner"
+        ],
+        "alternatives": [
+          {
+            "name": "BleachBit",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "CleanMyMac",
+      "CCleaner"
+    ]
+  },
+  "blender": {
+    "slug": "blender",
+    "name": "Blender",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-after-effects",
+        "title": "After Effects / CapCut",
+        "category": "Video & Audio",
+        "subjects": [
+          "After Effects",
+          "CapCut"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Fusion",
+            "status": "Offline"
+          },
+          {
+            "name": "Blender",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "After Effects",
+      "CapCut",
+      "DaVinci Fusion"
+    ]
+  },
+  "bookwyrm": {
+    "slug": "bookwyrm",
+    "name": "Bookwyrm",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-goodreads",
+        "title": "Goodreads",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Goodreads"
+        ],
+        "alternatives": [
+          {
+            "name": "OpenLibrary",
+            "status": "Web-based"
+          },
+          {
+            "name": "Bookwyrm",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Goodreads",
+      "OpenLibrary"
+    ]
+  },
+  "brave": {
+    "slug": "brave",
+    "name": "Brave",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chrome",
+        "title": "Google Chrome",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Google Chrome"
+        ],
+        "alternatives": [
+          {
+            "name": "Brave",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Firefox",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Chrome",
+      "Firefox"
+    ]
+  },
+  "bruno": {
+    "slug": "bruno",
+    "name": "Bruno",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-postman",
+        "title": "Postman",
+        "category": "Developer Tools",
+        "subjects": [
+          "Postman"
+        ],
+        "alternatives": [
+          {
+            "name": "Hoppscotch",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Bruno",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Postman",
+      "Hoppscotch"
+    ]
+  },
+  "cal-com": {
+    "slug": "cal-com",
+    "name": "Cal.com",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-calendly",
+        "title": "Calendly",
+        "category": "Communication",
+        "subjects": [
+          "Calendly"
+        ],
+        "alternatives": [
+          {
+            "name": "Cal.com",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Calendly"
+    ]
+  },
+  "calendly": {
+    "slug": "calendly",
+    "name": "Calendly",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-calendly",
+        "title": "Calendly",
+        "category": "Communication",
+        "subjects": [
+          "Calendly"
+        ],
+        "alternatives": [
+          {
+            "name": "Cal.com",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Cal.com"
+    ]
+  },
+  "camtasia": {
+    "slug": "camtasia",
+    "name": "Camtasia",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-camtasia",
+        "title": "Camtasia / ScreenFlow",
+        "category": "Video & Audio",
+        "subjects": [
+          "Camtasia",
+          "ScreenFlow"
+        ],
+        "alternatives": [
+          {
+            "name": "OBS Studio",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ScreenFlow",
+      "OBS Studio"
+    ]
+  },
+  "canva-pro": {
+    "slug": "canva-pro",
+    "name": "Canva Pro",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-canva",
+        "title": "Canva Pro",
+        "category": "Design",
+        "subjects": [
+          "Canva Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "Penpot",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Penpot",
+      "Krita"
+    ]
+  },
+  "capcut": {
+    "slug": "capcut",
+    "name": "CapCut",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-after-effects",
+        "title": "After Effects / CapCut",
+        "category": "Video & Audio",
+        "subjects": [
+          "After Effects",
+          "CapCut"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Fusion",
+            "status": "Offline"
+          },
+          {
+            "name": "Blender",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "After Effects",
+      "DaVinci Fusion",
+      "Blender"
+    ]
+  },
+  "caprover": {
+    "slug": "caprover",
+    "name": "CapRover",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-heroku",
+        "title": "Vercel / Heroku",
+        "category": "Developer Tools",
+        "subjects": [
+          "Vercel",
+          "Heroku"
+        ],
+        "alternatives": [
+          {
+            "name": "Coolify",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "CapRover",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Vercel",
+      "Heroku",
+      "Coolify"
+    ]
+  },
+  "ccleaner": {
+    "slug": "ccleaner",
+    "name": "CCleaner",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-ccleaner",
+        "title": "CleanMyMac / CCleaner",
+        "category": "Security & Utilities",
+        "subjects": [
+          "CleanMyMac",
+          "CCleaner"
+        ],
+        "alternatives": [
+          {
+            "name": "BleachBit",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "CleanMyMac",
+      "BleachBit"
+    ]
+  },
+  "chatgpt-plus": {
+    "slug": "chatgpt-plus",
+    "name": "ChatGPT Plus",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chatgpt-plus",
+        "title": "ChatGPT Plus",
+        "category": "AI & Automation",
+        "subjects": [
+          "ChatGPT Plus"
+        ],
+        "alternatives": [
+          {
+            "name": "Ollama",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "HuggingChat",
+            "status": "Web-based"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Ollama",
+      "HuggingChat"
+    ]
+  },
+  "cleanmymac": {
+    "slug": "cleanmymac",
+    "name": "CleanMyMac",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-ccleaner",
+        "title": "CleanMyMac / CCleaner",
+        "category": "Security & Utilities",
+        "subjects": [
+          "CleanMyMac",
+          "CCleaner"
+        ],
+        "alternatives": [
+          {
+            "name": "BleachBit",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "CCleaner",
+      "BleachBit"
+    ]
+  },
+  "continue": {
+    "slug": "continue",
+    "name": "Continue",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-copilot",
+        "title": "GitHub Copilot",
+        "category": "AI & Automation",
+        "subjects": [
+          "GitHub Copilot"
+        ],
+        "alternatives": [
+          {
+            "name": "Continue",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Tabby",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "GitHub Copilot",
+      "Tabby"
+    ]
+  },
+  "coolify": {
+    "slug": "coolify",
+    "name": "Coolify",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-heroku",
+        "title": "Vercel / Heroku",
+        "category": "Developer Tools",
+        "subjects": [
+          "Vercel",
+          "Heroku"
+        ],
+        "alternatives": [
+          {
+            "name": "Coolify",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "CapRover",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Vercel",
+      "Heroku",
+      "CapRover"
+    ]
+  },
+  "darktable": {
+    "slug": "darktable",
+    "name": "Darktable",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-lightroom",
+        "title": "Lightroom",
+        "category": "Design",
+        "subjects": [
+          "Lightroom"
+        ],
+        "alternatives": [
+          {
+            "name": "Darktable",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "RawTherapee",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Lightroom",
+      "RawTherapee"
+    ]
+  },
+  "davinci-fusion": {
+    "slug": "davinci-fusion",
+    "name": "DaVinci Fusion",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-after-effects",
+        "title": "After Effects / CapCut",
+        "category": "Video & Audio",
+        "subjects": [
+          "After Effects",
+          "CapCut"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Fusion",
+            "status": "Offline"
+          },
+          {
+            "name": "Blender",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "After Effects",
+      "CapCut",
+      "Blender"
+    ]
+  },
+  "davinci-resolve": {
+    "slug": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-premiere-pro",
+        "title": "Adobe Premiere Pro",
+        "category": "Video & Audio",
+        "subjects": [
+          "Adobe Premiere Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Resolve",
+            "status": "Offline"
+          },
+          {
+            "name": "Kdenlive",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Shotcut",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Premiere Pro",
+      "Kdenlive",
+      "Shotcut"
+    ]
+  },
+  "deepl": {
+    "slug": "deepl",
+    "name": "DeepL",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Web-based"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-translate",
+        "title": "Google Translate",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Google Translate"
+        ],
+        "alternatives": [
+          {
+            "name": "DeepL",
+            "status": "Web-based"
+          },
+          {
+            "name": "LibreTranslate",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Translate",
+      "LibreTranslate"
+    ]
+  },
+  "discord": {
+    "slug": "discord",
+    "name": "Discord",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-discord",
+        "title": "Discord",
+        "category": "Communication",
+        "subjects": [
+          "Discord"
+        ],
+        "alternatives": [
+          {
+            "name": "Revolt",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Revolt"
+    ]
+  },
+  "docuseal": {
+    "slug": "docuseal",
+    "name": "DocuSeal",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-docusign",
+        "title": "DocuSign",
+        "category": "Storage & Sync",
+        "subjects": [
+          "DocuSign"
+        ],
+        "alternatives": [
+          {
+            "name": "DocuSeal",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "DocuSign"
+    ]
+  },
+  "docusign": {
+    "slug": "docusign",
+    "name": "DocuSign",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-docusign",
+        "title": "DocuSign",
+        "category": "Storage & Sync",
+        "subjects": [
+          "DocuSign"
+        ],
+        "alternatives": [
+          {
+            "name": "DocuSeal",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "DocuSeal"
+    ]
+  },
+  "dropbox": {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-drive",
+        "title": "Google Drive / Dropbox",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Drive",
+          "Dropbox"
+        ],
+        "alternatives": [
+          {
+            "name": "Nextcloud",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Syncthing",
+            "status": "Open-Source · P2P"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Drive",
+      "Nextcloud",
+      "Syncthing"
+    ]
+  },
+  "element-matrix": {
+    "slug": "element-matrix",
+    "name": "Element (Matrix)",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-slack",
+        "title": "Slack",
+        "category": "Communication",
+        "subjects": [
+          "Slack"
+        ],
+        "alternatives": [
+          {
+            "name": "Mattermost",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Element (Matrix)",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Zulip",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Slack",
+      "Mattermost",
+      "Zulip"
+    ]
+  },
+  "erpnext": {
+    "slug": "erpnext",
+    "name": "ERPNext",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-salesforce",
+        "title": "Salesforce",
+        "category": "Business",
+        "subjects": [
+          "Salesforce"
+        ],
+        "alternatives": [
+          {
+            "name": "ERPNext",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "SuiteCRM",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Salesforce",
+      "SuiteCRM"
+    ]
+  },
+  "evernote": {
+    "slug": "evernote",
+    "name": "Evernote",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-evernote",
+        "title": "Evernote",
+        "category": "Productivity",
+        "subjects": [
+          "Evernote"
+        ],
+        "alternatives": [
+          {
+            "name": "Joplin",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Logseq",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Joplin",
+      "Logseq"
+    ]
+  },
+  "expressvpn": {
+    "slug": "expressvpn",
+    "name": "ExpressVPN",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-nordvpn",
+        "title": "ExpressVPN / NordVPN",
+        "category": "Security & Utilities",
+        "subjects": [
+          "ExpressVPN",
+          "NordVPN"
+        ],
+        "alternatives": [
+          {
+            "name": "ProtonVPN",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "WireGuard",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "NordVPN",
+      "ProtonVPN",
+      "WireGuard"
+    ]
+  },
+  "figma": {
+    "slug": "figma",
+    "name": "Figma",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-figma",
+        "title": "Figma",
+        "category": "Design",
+        "subjects": [
+          "Figma"
+        ],
+        "alternatives": [
+          {
+            "name": "Penpot",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Penpot"
+    ]
+  },
+  "firebase": {
+    "slug": "firebase",
+    "name": "Firebase",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-firebase",
+        "title": "Firebase",
+        "category": "Developer Tools",
+        "subjects": [
+          "Firebase"
+        ],
+        "alternatives": [
+          {
+            "name": "Supabase",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "PocketBase",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Supabase",
+      "PocketBase"
+    ]
+  },
+  "firefox": {
+    "slug": "firefox",
+    "name": "Firefox",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chrome",
+        "title": "Google Chrome",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Google Chrome"
+        ],
+        "alternatives": [
+          {
+            "name": "Brave",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Firefox",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Chrome",
+      "Brave"
+    ]
+  },
+  "fl-studio": {
+    "slug": "fl-studio",
+    "name": "FL Studio",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-fl-studio",
+        "title": "FL Studio / Ableton",
+        "category": "Video & Audio",
+        "subjects": [
+          "FL Studio",
+          "Ableton"
+        ],
+        "alternatives": [
+          {
+            "name": "LMMS",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Ableton",
+      "LMMS"
+    ]
+  },
+  "focalboard": {
+    "slug": "focalboard",
+    "name": "Focalboard",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-trello",
+        "title": "Trello / Asana",
+        "category": "Productivity",
+        "subjects": [
+          "Trello",
+          "Asana"
+        ],
+        "alternatives": [
+          {
+            "name": "Focalboard",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Wekan",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Trello",
+      "Asana",
+      "Wekan"
+    ]
+  },
+  "formbricks": {
+    "slug": "formbricks",
+    "name": "Formbricks",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-forms",
+        "title": "Google Forms / SurveyMonkey",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Forms",
+          "SurveyMonkey"
+        ],
+        "alternatives": [
+          {
+            "name": "LimeSurvey",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Formbricks",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Forms",
+      "SurveyMonkey",
+      "LimeSurvey"
+    ]
+  },
+  "freetube": {
+    "slug": "freetube",
+    "name": "FreeTube",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-youtube",
+        "title": "YouTube",
+        "category": "Browsing & Media",
+        "subjects": [
+          "YouTube"
+        ],
+        "alternatives": [
+          {
+            "name": "NewPipe",
+            "status": "Open-Source · Android"
+          },
+          {
+            "name": "FreeTube",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "PeerTube",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "YouTube",
+      "NewPipe",
+      "PeerTube"
+    ]
+  },
+  "gimp": {
+    "slug": "gimp",
+    "name": "GIMP",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-photoshop",
+        "title": "Photoshop",
+        "category": "Design",
+        "subjects": [
+          "Photoshop"
+        ],
+        "alternatives": [
+          {
+            "name": "Photopea",
+            "status": "Web-based"
+          },
+          {
+            "name": "GIMP",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Photoshop",
+      "Photopea",
+      "Krita"
+    ]
+  },
+  "gitea": {
+    "slug": "gitea",
+    "name": "Gitea",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-github",
+        "title": "GitHub",
+        "category": "Developer Tools",
+        "subjects": [
+          "GitHub"
+        ],
+        "alternatives": [
+          {
+            "name": "GitLab",
+            "status": "Web-based"
+          },
+          {
+            "name": "Gitea",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "GitHub",
+      "GitLab"
+    ]
+  },
+  "github": {
+    "slug": "github",
+    "name": "GitHub",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-github",
+        "title": "GitHub",
+        "category": "Developer Tools",
+        "subjects": [
+          "GitHub"
+        ],
+        "alternatives": [
+          {
+            "name": "GitLab",
+            "status": "Web-based"
+          },
+          {
+            "name": "Gitea",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "GitLab",
+      "Gitea"
+    ]
+  },
+  "github-copilot": {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-copilot",
+        "title": "GitHub Copilot",
+        "category": "AI & Automation",
+        "subjects": [
+          "GitHub Copilot"
+        ],
+        "alternatives": [
+          {
+            "name": "Continue",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Tabby",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Continue",
+      "Tabby"
+    ]
+  },
+  "gitlab": {
+    "slug": "gitlab",
+    "name": "GitLab",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Web-based"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-github",
+        "title": "GitHub",
+        "category": "Developer Tools",
+        "subjects": [
+          "GitHub"
+        ],
+        "alternatives": [
+          {
+            "name": "GitLab",
+            "status": "Web-based"
+          },
+          {
+            "name": "Gitea",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "GitHub",
+      "Gitea"
+    ]
+  },
+  "goodreads": {
+    "slug": "goodreads",
+    "name": "Goodreads",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-goodreads",
+        "title": "Goodreads",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Goodreads"
+        ],
+        "alternatives": [
+          {
+            "name": "OpenLibrary",
+            "status": "Web-based"
+          },
+          {
+            "name": "Bookwyrm",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "OpenLibrary",
+      "Bookwyrm"
+    ]
+  },
+  "google-analytics": {
+    "slug": "google-analytics",
+    "name": "Google Analytics",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-analytics",
+        "title": "Google Analytics",
+        "category": "Developer Tools",
+        "subjects": [
+          "Google Analytics"
+        ],
+        "alternatives": [
+          {
+            "name": "Plausible",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Umami",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Matomo",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Plausible",
+      "Umami",
+      "Matomo"
+    ]
+  },
+  "google-chrome": {
+    "slug": "google-chrome",
+    "name": "Google Chrome",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chrome",
+        "title": "Google Chrome",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Google Chrome"
+        ],
+        "alternatives": [
+          {
+            "name": "Brave",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Firefox",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Brave",
+      "Firefox"
+    ]
+  },
+  "google-drive": {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-drive",
+        "title": "Google Drive / Dropbox",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Drive",
+          "Dropbox"
+        ],
+        "alternatives": [
+          {
+            "name": "Nextcloud",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Syncthing",
+            "status": "Open-Source · P2P"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Dropbox",
+      "Nextcloud",
+      "Syncthing"
+    ]
+  },
+  "google-forms": {
+    "slug": "google-forms",
+    "name": "Google Forms",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-forms",
+        "title": "Google Forms / SurveyMonkey",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Forms",
+          "SurveyMonkey"
+        ],
+        "alternatives": [
+          {
+            "name": "LimeSurvey",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Formbricks",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "SurveyMonkey",
+      "LimeSurvey",
+      "Formbricks"
+    ]
+  },
+  "google-meet": {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zoom",
+        "title": "Zoom / Google Meet",
+        "category": "Communication",
+        "subjects": [
+          "Zoom",
+          "Google Meet"
+        ],
+        "alternatives": [
+          {
+            "name": "Jitsi Meet",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "BigBlueButton",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zoom",
+      "Jitsi Meet",
+      "BigBlueButton"
+    ]
+  },
+  "google-translate": {
+    "slug": "google-translate",
+    "name": "Google Translate",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-translate",
+        "title": "Google Translate",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Google Translate"
+        ],
+        "alternatives": [
+          {
+            "name": "DeepL",
+            "status": "Web-based"
+          },
+          {
+            "name": "LibreTranslate",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "DeepL",
+      "LibreTranslate"
+    ]
+  },
+  "heroku": {
+    "slug": "heroku",
+    "name": "Heroku",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-heroku",
+        "title": "Vercel / Heroku",
+        "category": "Developer Tools",
+        "subjects": [
+          "Vercel",
+          "Heroku"
+        ],
+        "alternatives": [
+          {
+            "name": "Coolify",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "CapRover",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Vercel",
+      "Coolify",
+      "CapRover"
+    ]
+  },
+  "hoppscotch": {
+    "slug": "hoppscotch",
+    "name": "Hoppscotch",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-postman",
+        "title": "Postman",
+        "category": "Developer Tools",
+        "subjects": [
+          "Postman"
+        ],
+        "alternatives": [
+          {
+            "name": "Hoppscotch",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Bruno",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Postman",
+      "Bruno"
+    ]
+  },
+  "huggingchat": {
+    "slug": "huggingchat",
+    "name": "HuggingChat",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Web-based"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chatgpt-plus",
+        "title": "ChatGPT Plus",
+        "category": "AI & Automation",
+        "subjects": [
+          "ChatGPT Plus"
+        ],
+        "alternatives": [
+          {
+            "name": "Ollama",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "HuggingChat",
+            "status": "Web-based"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ChatGPT Plus",
+      "Ollama"
+    ]
+  },
+  "inkscape": {
+    "slug": "inkscape",
+    "name": "Inkscape",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-illustrator",
+        "title": "Adobe Illustrator",
+        "category": "Design",
+        "subjects": [
+          "Adobe Illustrator"
+        ],
+        "alternatives": [
+          {
+            "name": "Inkscape",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Illustrator"
+    ]
+  },
+  "instapaper": {
+    "slug": "instapaper",
+    "name": "Instapaper",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-pocket",
+        "title": "Pocket / Instapaper",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Pocket",
+          "Instapaper"
+        ],
+        "alternatives": [
+          {
+            "name": "Wallabag",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Pocket",
+      "Wallabag"
+    ]
+  },
+  "jira": {
+    "slug": "jira",
+    "name": "Jira",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-jira",
+        "title": "Jira",
+        "category": "Productivity",
+        "subjects": [
+          "Jira"
+        ],
+        "alternatives": [
+          {
+            "name": "Plane",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Vikunja",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Plane",
+      "Vikunja"
+    ]
+  },
+  "jitsi-meet": {
+    "slug": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zoom",
+        "title": "Zoom / Google Meet",
+        "category": "Communication",
+        "subjects": [
+          "Zoom",
+          "Google Meet"
+        ],
+        "alternatives": [
+          {
+            "name": "Jitsi Meet",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "BigBlueButton",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zoom",
+      "Google Meet",
+      "BigBlueButton"
+    ]
+  },
+  "joplin": {
+    "slug": "joplin",
+    "name": "Joplin",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-evernote",
+        "title": "Evernote",
+        "category": "Productivity",
+        "subjects": [
+          "Evernote"
+        ],
+        "alternatives": [
+          {
+            "name": "Joplin",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Logseq",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Evernote",
+      "Logseq"
+    ]
+  },
+  "kdenlive": {
+    "slug": "kdenlive",
+    "name": "Kdenlive",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-premiere-pro",
+        "title": "Adobe Premiere Pro",
+        "category": "Video & Audio",
+        "subjects": [
+          "Adobe Premiere Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Resolve",
+            "status": "Offline"
+          },
+          {
+            "name": "Kdenlive",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Shotcut",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Premiere Pro",
+      "DaVinci Resolve",
+      "Shotcut"
+    ]
+  },
+  "keepassxc": {
+    "slug": "keepassxc",
+    "name": "KeePassXC",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-1password",
+        "title": "1Password / LastPass",
+        "category": "Storage & Sync",
+        "subjects": [
+          "1Password",
+          "LastPass"
+        ],
+        "alternatives": [
+          {
+            "name": "Bitwarden",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "KeePassXC",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "1Password",
+      "LastPass",
+      "Bitwarden"
+    ]
+  },
+  "krita": {
+    "slug": "krita",
+    "name": "Krita",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative",
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-photoshop",
+        "title": "Photoshop",
+        "category": "Design",
+        "subjects": [
+          "Photoshop"
+        ],
+        "alternatives": [
+          {
+            "name": "Photopea",
+            "status": "Web-based"
+          },
+          {
+            "name": "GIMP",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      },
+      {
+        "slug": "alternative-to-canva",
+        "title": "Canva Pro",
+        "category": "Design",
+        "subjects": [
+          "Canva Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "Penpot",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Photoshop",
+      "Photopea",
+      "GIMP",
+      "Canva Pro",
+      "Penpot"
+    ]
+  },
+  "lastpass": {
+    "slug": "lastpass",
+    "name": "LastPass",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-1password",
+        "title": "1Password / LastPass",
+        "category": "Storage & Sync",
+        "subjects": [
+          "1Password",
+          "LastPass"
+        ],
+        "alternatives": [
+          {
+            "name": "Bitwarden",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "KeePassXC",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "1Password",
+      "Bitwarden",
+      "KeePassXC"
+    ]
+  },
+  "libreoffice": {
+    "slug": "libreoffice",
+    "name": "LibreOffice",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-microsoft-office",
+        "title": "Microsoft Office",
+        "category": "Productivity",
+        "subjects": [
+          "Microsoft Office"
+        ],
+        "alternatives": [
+          {
+            "name": "LibreOffice",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "OnlyOffice",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Microsoft Office",
+      "OnlyOffice"
+    ]
+  },
+  "libretranslate": {
+    "slug": "libretranslate",
+    "name": "LibreTranslate",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-translate",
+        "title": "Google Translate",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Google Translate"
+        ],
+        "alternatives": [
+          {
+            "name": "DeepL",
+            "status": "Web-based"
+          },
+          {
+            "name": "LibreTranslate",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Translate",
+      "DeepL"
+    ]
+  },
+  "lightroom": {
+    "slug": "lightroom",
+    "name": "Lightroom",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-lightroom",
+        "title": "Lightroom",
+        "category": "Design",
+        "subjects": [
+          "Lightroom"
+        ],
+        "alternatives": [
+          {
+            "name": "Darktable",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "RawTherapee",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Darktable",
+      "RawTherapee"
+    ]
+  },
+  "limesurvey": {
+    "slug": "limesurvey",
+    "name": "LimeSurvey",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-forms",
+        "title": "Google Forms / SurveyMonkey",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Forms",
+          "SurveyMonkey"
+        ],
+        "alternatives": [
+          {
+            "name": "LimeSurvey",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Formbricks",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Forms",
+      "SurveyMonkey",
+      "Formbricks"
+    ]
+  },
+  "listmonk": {
+    "slug": "listmonk",
+    "name": "Listmonk",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-mailchimp",
+        "title": "Mailchimp",
+        "category": "Business",
+        "subjects": [
+          "Mailchimp"
+        ],
+        "alternatives": [
+          {
+            "name": "Listmonk",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Mautic",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Mailchimp",
+      "Mautic"
+    ]
+  },
+  "lmms": {
+    "slug": "lmms",
+    "name": "LMMS",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-fl-studio",
+        "title": "FL Studio / Ableton",
+        "category": "Video & Audio",
+        "subjects": [
+          "FL Studio",
+          "Ableton"
+        ],
+        "alternatives": [
+          {
+            "name": "LMMS",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "FL Studio",
+      "Ableton"
+    ]
+  },
+  "localsend": {
+    "slug": "localsend",
+    "name": "LocalSend",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-wetransfer",
+        "title": "WeTransfer",
+        "category": "Storage & Sync",
+        "subjects": [
+          "WeTransfer"
+        ],
+        "alternatives": [
+          {
+            "name": "PairDrop",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "LocalSend",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WeTransfer",
+      "PairDrop"
+    ]
+  },
+  "logseq": {
+    "slug": "logseq",
+    "name": "Logseq",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-evernote",
+        "title": "Evernote",
+        "category": "Productivity",
+        "subjects": [
+          "Evernote"
+        ],
+        "alternatives": [
+          {
+            "name": "Joplin",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Logseq",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Evernote",
+      "Joplin"
+    ]
+  },
+  "mailchimp": {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-mailchimp",
+        "title": "Mailchimp",
+        "category": "Business",
+        "subjects": [
+          "Mailchimp"
+        ],
+        "alternatives": [
+          {
+            "name": "Listmonk",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Mautic",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Listmonk",
+      "Mautic"
+    ]
+  },
+  "matomo": {
+    "slug": "matomo",
+    "name": "Matomo",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-analytics",
+        "title": "Google Analytics",
+        "category": "Developer Tools",
+        "subjects": [
+          "Google Analytics"
+        ],
+        "alternatives": [
+          {
+            "name": "Plausible",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Umami",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Matomo",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Analytics",
+      "Plausible",
+      "Umami"
+    ]
+  },
+  "mattermost": {
+    "slug": "mattermost",
+    "name": "Mattermost",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-slack",
+        "title": "Slack",
+        "category": "Communication",
+        "subjects": [
+          "Slack"
+        ],
+        "alternatives": [
+          {
+            "name": "Mattermost",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Element (Matrix)",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Zulip",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Slack",
+      "Element (Matrix)",
+      "Zulip"
+    ]
+  },
+  "mautic": {
+    "slug": "mautic",
+    "name": "Mautic",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-mailchimp",
+        "title": "Mailchimp",
+        "category": "Business",
+        "subjects": [
+          "Mailchimp"
+        ],
+        "alternatives": [
+          {
+            "name": "Listmonk",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Mautic",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Mailchimp",
+      "Listmonk"
+    ]
+  },
+  "microsoft-office": {
+    "slug": "microsoft-office",
+    "name": "Microsoft Office",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-microsoft-office",
+        "title": "Microsoft Office",
+        "category": "Productivity",
+        "subjects": [
+          "Microsoft Office"
+        ],
+        "alternatives": [
+          {
+            "name": "LibreOffice",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "OnlyOffice",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "LibreOffice",
+      "OnlyOffice"
+    ]
+  },
+  "midjourney": {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-midjourney",
+        "title": "Midjourney",
+        "category": "AI & Automation",
+        "subjects": [
+          "Midjourney"
+        ],
+        "alternatives": [
+          {
+            "name": "Stable Diffusion",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Stable Diffusion"
+    ]
+  },
+  "n8n": {
+    "slug": "n8n",
+    "name": "n8n",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zapier",
+        "title": "Zapier",
+        "category": "AI & Automation",
+        "subjects": [
+          "Zapier"
+        ],
+        "alternatives": [
+          {
+            "name": "n8n",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Activepieces",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zapier",
+      "Activepieces"
+    ]
+  },
+  "newpipe": {
+    "slug": "newpipe",
+    "name": "NewPipe",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Android"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-youtube",
+        "title": "YouTube",
+        "category": "Browsing & Media",
+        "subjects": [
+          "YouTube"
+        ],
+        "alternatives": [
+          {
+            "name": "NewPipe",
+            "status": "Open-Source · Android"
+          },
+          {
+            "name": "FreeTube",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "PeerTube",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "YouTube",
+      "FreeTube",
+      "PeerTube"
+    ]
+  },
+  "nextcloud": {
+    "slug": "nextcloud",
+    "name": "Nextcloud",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-drive",
+        "title": "Google Drive / Dropbox",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Drive",
+          "Dropbox"
+        ],
+        "alternatives": [
+          {
+            "name": "Nextcloud",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Syncthing",
+            "status": "Open-Source · P2P"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Drive",
+      "Dropbox",
+      "Syncthing"
+    ]
+  },
+  "nocodb": {
+    "slug": "nocodb",
+    "name": "NocoDB",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-airtable",
+        "title": "Airtable",
+        "category": "Business",
+        "subjects": [
+          "Airtable"
+        ],
+        "alternatives": [
+          {
+            "name": "NocoDB",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Baserow",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Airtable",
+      "Baserow"
+    ]
+  },
+  "nordvpn": {
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-nordvpn",
+        "title": "ExpressVPN / NordVPN",
+        "category": "Security & Utilities",
+        "subjects": [
+          "ExpressVPN",
+          "NordVPN"
+        ],
+        "alternatives": [
+          {
+            "name": "ProtonVPN",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "WireGuard",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ExpressVPN",
+      "ProtonVPN",
+      "WireGuard"
+    ]
+  },
+  "notion": {
+    "slug": "notion",
+    "name": "Notion",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-notion",
+        "title": "Notion",
+        "category": "Productivity",
+        "subjects": [
+          "Notion"
+        ],
+        "alternatives": [
+          {
+            "name": "Obsidian",
+            "status": "Offline"
+          },
+          {
+            "name": "AppFlowy",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "AFFiNE",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Obsidian",
+      "AppFlowy",
+      "AFFiNE"
+    ]
+  },
+  "obs-studio": {
+    "slug": "obs-studio",
+    "name": "OBS Studio",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-camtasia",
+        "title": "Camtasia / ScreenFlow",
+        "category": "Video & Audio",
+        "subjects": [
+          "Camtasia",
+          "ScreenFlow"
+        ],
+        "alternatives": [
+          {
+            "name": "OBS Studio",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Camtasia",
+      "ScreenFlow"
+    ]
+  },
+  "obsidian": {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-notion",
+        "title": "Notion",
+        "category": "Productivity",
+        "subjects": [
+          "Notion"
+        ],
+        "alternatives": [
+          {
+            "name": "Obsidian",
+            "status": "Offline"
+          },
+          {
+            "name": "AppFlowy",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "AFFiNE",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Notion",
+      "AppFlowy",
+      "AFFiNE"
+    ]
+  },
+  "okular": {
+    "slug": "okular",
+    "name": "Okular",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-adobe-acrobat",
+        "title": "Adobe Acrobat Pro",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Adobe Acrobat Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "PDF24",
+            "status": "Offline"
+          },
+          {
+            "name": "Okular",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Acrobat Pro",
+      "PDF24"
+    ]
+  },
+  "ollama": {
+    "slug": "ollama",
+    "name": "Ollama",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-chatgpt-plus",
+        "title": "ChatGPT Plus",
+        "category": "AI & Automation",
+        "subjects": [
+          "ChatGPT Plus"
+        ],
+        "alternatives": [
+          {
+            "name": "Ollama",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "HuggingChat",
+            "status": "Web-based"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ChatGPT Plus",
+      "HuggingChat"
+    ]
+  },
+  "onlyoffice": {
+    "slug": "onlyoffice",
+    "name": "OnlyOffice",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-microsoft-office",
+        "title": "Microsoft Office",
+        "category": "Productivity",
+        "subjects": [
+          "Microsoft Office"
+        ],
+        "alternatives": [
+          {
+            "name": "LibreOffice",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "OnlyOffice",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Microsoft Office",
+      "LibreOffice"
+    ]
+  },
+  "openlibrary": {
+    "slug": "openlibrary",
+    "name": "OpenLibrary",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Web-based"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-goodreads",
+        "title": "Goodreads",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Goodreads"
+        ],
+        "alternatives": [
+          {
+            "name": "OpenLibrary",
+            "status": "Web-based"
+          },
+          {
+            "name": "Bookwyrm",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Goodreads",
+      "Bookwyrm"
+    ]
+  },
+  "opensign": {
+    "slug": "opensign",
+    "name": "OpenSign",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zapier-sign",
+        "title": "Zapier Sign",
+        "category": "Business",
+        "subjects": [
+          "Zapier Sign"
+        ],
+        "alternatives": [
+          {
+            "name": "OpenSign",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Zapier Sign"
+    ]
+  },
+  "otter-ai": {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-otter-ai",
+        "title": "Otter.ai",
+        "category": "AI & Automation",
+        "subjects": [
+          "Otter.ai"
+        ],
+        "alternatives": [
+          {
+            "name": "Whisper",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Whisper"
+    ]
+  },
+  "pairdrop": {
+    "slug": "pairdrop",
+    "name": "PairDrop",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-wetransfer",
+        "title": "WeTransfer",
+        "category": "Storage & Sync",
+        "subjects": [
+          "WeTransfer"
+        ],
+        "alternatives": [
+          {
+            "name": "PairDrop",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "LocalSend",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WeTransfer",
+      "LocalSend"
+    ]
+  },
+  "pdf24": {
+    "slug": "pdf24",
+    "name": "PDF24",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-adobe-acrobat",
+        "title": "Adobe Acrobat Pro",
+        "category": "Security & Utilities",
+        "subjects": [
+          "Adobe Acrobat Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "PDF24",
+            "status": "Offline"
+          },
+          {
+            "name": "Okular",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Acrobat Pro",
+      "Okular"
+    ]
+  },
+  "peertube": {
+    "slug": "peertube",
+    "name": "PeerTube",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-youtube",
+        "title": "YouTube",
+        "category": "Browsing & Media",
+        "subjects": [
+          "YouTube"
+        ],
+        "alternatives": [
+          {
+            "name": "NewPipe",
+            "status": "Open-Source · Android"
+          },
+          {
+            "name": "FreeTube",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "PeerTube",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "YouTube",
+      "NewPipe",
+      "FreeTube"
+    ]
+  },
+  "penpot": {
+    "slug": "penpot",
+    "name": "Penpot",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative",
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-canva",
+        "title": "Canva Pro",
+        "category": "Design",
+        "subjects": [
+          "Canva Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "Penpot",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      },
+      {
+        "slug": "alternative-to-figma",
+        "title": "Figma",
+        "category": "Design",
+        "subjects": [
+          "Figma"
+        ],
+        "alternatives": [
+          {
+            "name": "Penpot",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Canva Pro",
+      "Krita",
+      "Figma"
+    ]
+  },
+  "photopea": {
+    "slug": "photopea",
+    "name": "Photopea",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Web-based"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-photoshop",
+        "title": "Photoshop",
+        "category": "Design",
+        "subjects": [
+          "Photoshop"
+        ],
+        "alternatives": [
+          {
+            "name": "Photopea",
+            "status": "Web-based"
+          },
+          {
+            "name": "GIMP",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Photoshop",
+      "GIMP",
+      "Krita"
+    ]
+  },
+  "photoshop": {
+    "slug": "photoshop",
+    "name": "Photoshop",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-photoshop",
+        "title": "Photoshop",
+        "category": "Design",
+        "subjects": [
+          "Photoshop"
+        ],
+        "alternatives": [
+          {
+            "name": "Photopea",
+            "status": "Web-based"
+          },
+          {
+            "name": "GIMP",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Krita",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Photopea",
+      "GIMP",
+      "Krita"
+    ]
+  },
+  "plane": {
+    "slug": "plane",
+    "name": "Plane",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-jira",
+        "title": "Jira",
+        "category": "Productivity",
+        "subjects": [
+          "Jira"
+        ],
+        "alternatives": [
+          {
+            "name": "Plane",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Vikunja",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Jira",
+      "Vikunja"
+    ]
+  },
+  "plausible": {
+    "slug": "plausible",
+    "name": "Plausible",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-analytics",
+        "title": "Google Analytics",
+        "category": "Developer Tools",
+        "subjects": [
+          "Google Analytics"
+        ],
+        "alternatives": [
+          {
+            "name": "Plausible",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Umami",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Matomo",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Analytics",
+      "Umami",
+      "Matomo"
+    ]
+  },
+  "pocket": {
+    "slug": "pocket",
+    "name": "Pocket",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-pocket",
+        "title": "Pocket / Instapaper",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Pocket",
+          "Instapaper"
+        ],
+        "alternatives": [
+          {
+            "name": "Wallabag",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Instapaper",
+      "Wallabag"
+    ]
+  },
+  "pocketbase": {
+    "slug": "pocketbase",
+    "name": "PocketBase",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-firebase",
+        "title": "Firebase",
+        "category": "Developer Tools",
+        "subjects": [
+          "Firebase"
+        ],
+        "alternatives": [
+          {
+            "name": "Supabase",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "PocketBase",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Firebase",
+      "Supabase"
+    ]
+  },
+  "postman": {
+    "slug": "postman",
+    "name": "Postman",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-postman",
+        "title": "Postman",
+        "category": "Developer Tools",
+        "subjects": [
+          "Postman"
+        ],
+        "alternatives": [
+          {
+            "name": "Hoppscotch",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Bruno",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Hoppscotch",
+      "Bruno"
+    ]
+  },
+  "prestashop": {
+    "slug": "prestashop",
+    "name": "PrestaShop",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-shopify",
+        "title": "Shopify",
+        "category": "Business",
+        "subjects": [
+          "Shopify"
+        ],
+        "alternatives": [
+          {
+            "name": "WooCommerce",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "PrestaShop",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Shopify",
+      "WooCommerce"
+    ]
+  },
+  "protonvpn": {
+    "slug": "protonvpn",
+    "name": "ProtonVPN",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-nordvpn",
+        "title": "ExpressVPN / NordVPN",
+        "category": "Security & Utilities",
+        "subjects": [
+          "ExpressVPN",
+          "NordVPN"
+        ],
+        "alternatives": [
+          {
+            "name": "ProtonVPN",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "WireGuard",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ExpressVPN",
+      "NordVPN",
+      "WireGuard"
+    ]
+  },
+  "rawtherapee": {
+    "slug": "rawtherapee",
+    "name": "RawTherapee",
+    "categories": [
+      "Design"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-lightroom",
+        "title": "Lightroom",
+        "category": "Design",
+        "subjects": [
+          "Lightroom"
+        ],
+        "alternatives": [
+          {
+            "name": "Darktable",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "RawTherapee",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Lightroom",
+      "Darktable"
+    ]
+  },
+  "reaper": {
+    "slug": "reaper",
+    "name": "Reaper",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Paid · Trial available"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-audacity",
+        "title": "Audacity",
+        "category": "Video & Audio",
+        "subjects": [
+          "Audacity"
+        ],
+        "alternatives": [
+          {
+            "name": "Tenacity",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Reaper",
+            "status": "Paid · Trial available"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Audacity",
+      "Tenacity"
+    ]
+  },
+  "revolt": {
+    "slug": "revolt",
+    "name": "Revolt",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-discord",
+        "title": "Discord",
+        "category": "Communication",
+        "subjects": [
+          "Discord"
+        ],
+        "alternatives": [
+          {
+            "name": "Revolt",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Discord"
+    ]
+  },
+  "salesforce": {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-salesforce",
+        "title": "Salesforce",
+        "category": "Business",
+        "subjects": [
+          "Salesforce"
+        ],
+        "alternatives": [
+          {
+            "name": "ERPNext",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "SuiteCRM",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ERPNext",
+      "SuiteCRM"
+    ]
+  },
+  "screenflow": {
+    "slug": "screenflow",
+    "name": "ScreenFlow",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-camtasia",
+        "title": "Camtasia / ScreenFlow",
+        "category": "Video & Audio",
+        "subjects": [
+          "Camtasia",
+          "ScreenFlow"
+        ],
+        "alternatives": [
+          {
+            "name": "OBS Studio",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Camtasia",
+      "OBS Studio"
+    ]
+  },
+  "shopify": {
+    "slug": "shopify",
+    "name": "Shopify",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-shopify",
+        "title": "Shopify",
+        "category": "Business",
+        "subjects": [
+          "Shopify"
+        ],
+        "alternatives": [
+          {
+            "name": "WooCommerce",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "PrestaShop",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WooCommerce",
+      "PrestaShop"
+    ]
+  },
+  "shotcut": {
+    "slug": "shotcut",
+    "name": "Shotcut",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-premiere-pro",
+        "title": "Adobe Premiere Pro",
+        "category": "Video & Audio",
+        "subjects": [
+          "Adobe Premiere Pro"
+        ],
+        "alternatives": [
+          {
+            "name": "DaVinci Resolve",
+            "status": "Offline"
+          },
+          {
+            "name": "Kdenlive",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Shotcut",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Adobe Premiere Pro",
+      "DaVinci Resolve",
+      "Kdenlive"
+    ]
+  },
+  "signal": {
+    "slug": "signal",
+    "name": "Signal",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-whatsapp",
+        "title": "WhatsApp / Telegram",
+        "category": "Communication",
+        "subjects": [
+          "WhatsApp",
+          "Telegram"
+        ],
+        "alternatives": [
+          {
+            "name": "Signal",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WhatsApp",
+      "Telegram"
+    ]
+  },
+  "slack": {
+    "slug": "slack",
+    "name": "Slack",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-slack",
+        "title": "Slack",
+        "category": "Communication",
+        "subjects": [
+          "Slack"
+        ],
+        "alternatives": [
+          {
+            "name": "Mattermost",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Element (Matrix)",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Zulip",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Mattermost",
+      "Element (Matrix)",
+      "Zulip"
+    ]
+  },
+  "spotify": {
+    "slug": "spotify",
+    "name": "Spotify",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-spotify",
+        "title": "Spotify",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Spotify"
+        ],
+        "alternatives": [
+          {
+            "name": "Spotube",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Spotube"
+    ]
+  },
+  "spotube": {
+    "slug": "spotube",
+    "name": "Spotube",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-spotify",
+        "title": "Spotify",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Spotify"
+        ],
+        "alternatives": [
+          {
+            "name": "Spotube",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Spotify"
+    ]
+  },
+  "stable-diffusion": {
+    "slug": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-midjourney",
+        "title": "Midjourney",
+        "category": "AI & Automation",
+        "subjects": [
+          "Midjourney"
+        ],
+        "alternatives": [
+          {
+            "name": "Stable Diffusion",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Midjourney"
+    ]
+  },
+  "suitecrm": {
+    "slug": "suitecrm",
+    "name": "SuiteCRM",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-salesforce",
+        "title": "Salesforce",
+        "category": "Business",
+        "subjects": [
+          "Salesforce"
+        ],
+        "alternatives": [
+          {
+            "name": "ERPNext",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "SuiteCRM",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Salesforce",
+      "ERPNext"
+    ]
+  },
+  "supabase": {
+    "slug": "supabase",
+    "name": "Supabase",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-firebase",
+        "title": "Firebase",
+        "category": "Developer Tools",
+        "subjects": [
+          "Firebase"
+        ],
+        "alternatives": [
+          {
+            "name": "Supabase",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "PocketBase",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Firebase",
+      "PocketBase"
+    ]
+  },
+  "surveymonkey": {
+    "slug": "surveymonkey",
+    "name": "SurveyMonkey",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-forms",
+        "title": "Google Forms / SurveyMonkey",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Forms",
+          "SurveyMonkey"
+        ],
+        "alternatives": [
+          {
+            "name": "LimeSurvey",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Formbricks",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Forms",
+      "LimeSurvey",
+      "Formbricks"
+    ]
+  },
+  "syncthing": {
+    "slug": "syncthing",
+    "name": "Syncthing",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · P2P"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-drive",
+        "title": "Google Drive / Dropbox",
+        "category": "Storage & Sync",
+        "subjects": [
+          "Google Drive",
+          "Dropbox"
+        ],
+        "alternatives": [
+          {
+            "name": "Nextcloud",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Syncthing",
+            "status": "Open-Source · P2P"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Drive",
+      "Dropbox",
+      "Nextcloud"
+    ]
+  },
+  "tabby": {
+    "slug": "tabby",
+    "name": "Tabby",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-copilot",
+        "title": "GitHub Copilot",
+        "category": "AI & Automation",
+        "subjects": [
+          "GitHub Copilot"
+        ],
+        "alternatives": [
+          {
+            "name": "Continue",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Tabby",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "GitHub Copilot",
+      "Continue"
+    ]
+  },
+  "telegram": {
+    "slug": "telegram",
+    "name": "Telegram",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-whatsapp",
+        "title": "WhatsApp / Telegram",
+        "category": "Communication",
+        "subjects": [
+          "WhatsApp",
+          "Telegram"
+        ],
+        "alternatives": [
+          {
+            "name": "Signal",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "WhatsApp",
+      "Signal"
+    ]
+  },
+  "tenacity": {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "categories": [
+      "Video & Audio"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-audacity",
+        "title": "Audacity",
+        "category": "Video & Audio",
+        "subjects": [
+          "Audacity"
+        ],
+        "alternatives": [
+          {
+            "name": "Tenacity",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Reaper",
+            "status": "Paid · Trial available"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Audacity",
+      "Reaper"
+    ]
+  },
+  "trello": {
+    "slug": "trello",
+    "name": "Trello",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-trello",
+        "title": "Trello / Asana",
+        "category": "Productivity",
+        "subjects": [
+          "Trello",
+          "Asana"
+        ],
+        "alternatives": [
+          {
+            "name": "Focalboard",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Wekan",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Asana",
+      "Focalboard",
+      "Wekan"
+    ]
+  },
+  "umami": {
+    "slug": "umami",
+    "name": "Umami",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-google-analytics",
+        "title": "Google Analytics",
+        "category": "Developer Tools",
+        "subjects": [
+          "Google Analytics"
+        ],
+        "alternatives": [
+          {
+            "name": "Plausible",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Umami",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Matomo",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Analytics",
+      "Plausible",
+      "Matomo"
+    ]
+  },
+  "vercel": {
+    "slug": "vercel",
+    "name": "Vercel",
+    "categories": [
+      "Developer Tools"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-heroku",
+        "title": "Vercel / Heroku",
+        "category": "Developer Tools",
+        "subjects": [
+          "Vercel",
+          "Heroku"
+        ],
+        "alternatives": [
+          {
+            "name": "Coolify",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "CapRover",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Heroku",
+      "Coolify",
+      "CapRover"
+    ]
+  },
+  "vikunja": {
+    "slug": "vikunja",
+    "name": "Vikunja",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-jira",
+        "title": "Jira",
+        "category": "Productivity",
+        "subjects": [
+          "Jira"
+        ],
+        "alternatives": [
+          {
+            "name": "Plane",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Vikunja",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Jira",
+      "Plane"
+    ]
+  },
+  "wallabag": {
+    "slug": "wallabag",
+    "name": "Wallabag",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-pocket",
+        "title": "Pocket / Instapaper",
+        "category": "Browsing & Media",
+        "subjects": [
+          "Pocket",
+          "Instapaper"
+        ],
+        "alternatives": [
+          {
+            "name": "Wallabag",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Pocket",
+      "Instapaper"
+    ]
+  },
+  "wekan": {
+    "slug": "wekan",
+    "name": "Wekan",
+    "categories": [
+      "Productivity"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Web"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-trello",
+        "title": "Trello / Asana",
+        "category": "Productivity",
+        "subjects": [
+          "Trello",
+          "Asana"
+        ],
+        "alternatives": [
+          {
+            "name": "Focalboard",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "Wekan",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Trello",
+      "Asana",
+      "Focalboard"
+    ]
+  },
+  "wetransfer": {
+    "slug": "wetransfer",
+    "name": "WeTransfer",
+    "categories": [
+      "Storage & Sync"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-wetransfer",
+        "title": "WeTransfer",
+        "category": "Storage & Sync",
+        "subjects": [
+          "WeTransfer"
+        ],
+        "alternatives": [
+          {
+            "name": "PairDrop",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "LocalSend",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "PairDrop",
+      "LocalSend"
+    ]
+  },
+  "whatsapp": {
+    "slug": "whatsapp",
+    "name": "WhatsApp",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-whatsapp",
+        "title": "WhatsApp / Telegram",
+        "category": "Communication",
+        "subjects": [
+          "WhatsApp",
+          "Telegram"
+        ],
+        "alternatives": [
+          {
+            "name": "Signal",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Telegram",
+      "Signal"
+    ]
+  },
+  "whisper": {
+    "slug": "whisper",
+    "name": "Whisper",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-otter-ai",
+        "title": "Otter.ai",
+        "category": "AI & Automation",
+        "subjects": [
+          "Otter.ai"
+        ],
+        "alternatives": [
+          {
+            "name": "Whisper",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Otter.ai"
+    ]
+  },
+  "winrar": {
+    "slug": "winrar",
+    "name": "WinRAR",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-winrar",
+        "title": "WinRAR",
+        "category": "Security & Utilities",
+        "subjects": [
+          "WinRAR"
+        ],
+        "alternatives": [
+          {
+            "name": "7-Zip",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "7-Zip"
+    ]
+  },
+  "wireguard": {
+    "slug": "wireguard",
+    "name": "WireGuard",
+    "categories": [
+      "Security & Utilities"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Offline"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-nordvpn",
+        "title": "ExpressVPN / NordVPN",
+        "category": "Security & Utilities",
+        "subjects": [
+          "ExpressVPN",
+          "NordVPN"
+        ],
+        "alternatives": [
+          {
+            "name": "ProtonVPN",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "WireGuard",
+            "status": "Open-Source · Offline"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "ExpressVPN",
+      "NordVPN",
+      "ProtonVPN"
+    ]
+  },
+  "woocommerce": {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-shopify",
+        "title": "Shopify",
+        "category": "Business",
+        "subjects": [
+          "Shopify"
+        ],
+        "alternatives": [
+          {
+            "name": "WooCommerce",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "PrestaShop",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Shopify",
+      "PrestaShop"
+    ]
+  },
+  "youtube": {
+    "slug": "youtube",
+    "name": "YouTube",
+    "categories": [
+      "Browsing & Media"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-youtube",
+        "title": "YouTube",
+        "category": "Browsing & Media",
+        "subjects": [
+          "YouTube"
+        ],
+        "alternatives": [
+          {
+            "name": "NewPipe",
+            "status": "Open-Source · Android"
+          },
+          {
+            "name": "FreeTube",
+            "status": "Open-Source · Offline"
+          },
+          {
+            "name": "PeerTube",
+            "status": "Open-Source · Web"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "NewPipe",
+      "FreeTube",
+      "PeerTube"
+    ]
+  },
+  "zapier": {
+    "slug": "zapier",
+    "name": "Zapier",
+    "categories": [
+      "AI & Automation"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zapier",
+        "title": "Zapier",
+        "category": "AI & Automation",
+        "subjects": [
+          "Zapier"
+        ],
+        "alternatives": [
+          {
+            "name": "n8n",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Activepieces",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "n8n",
+      "Activepieces"
+    ]
+  },
+  "zapier-sign": {
+    "slug": "zapier-sign",
+    "name": "Zapier Sign",
+    "categories": [
+      "Business"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zapier-sign",
+        "title": "Zapier Sign",
+        "category": "Business",
+        "subjects": [
+          "Zapier Sign"
+        ],
+        "alternatives": [
+          {
+            "name": "OpenSign",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "OpenSign"
+    ]
+  },
+  "zoom": {
+    "slug": "zoom",
+    "name": "Zoom",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "comparison subject"
+    ],
+    "labels": [],
+    "comparisons": [
+      {
+        "slug": "alternative-to-zoom",
+        "title": "Zoom / Google Meet",
+        "category": "Communication",
+        "subjects": [
+          "Zoom",
+          "Google Meet"
+        ],
+        "alternatives": [
+          {
+            "name": "Jitsi Meet",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "BigBlueButton",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Google Meet",
+      "Jitsi Meet",
+      "BigBlueButton"
+    ]
+  },
+  "zulip": {
+    "slug": "zulip",
+    "name": "Zulip",
+    "categories": [
+      "Communication"
+    ],
+    "roles": [
+      "listed alternative"
+    ],
+    "labels": [
+      "Open-Source · Self-hosted"
+    ],
+    "comparisons": [
+      {
+        "slug": "alternative-to-slack",
+        "title": "Slack",
+        "category": "Communication",
+        "subjects": [
+          "Slack"
+        ],
+        "alternatives": [
+          {
+            "name": "Mattermost",
+            "status": "Open-Source · Self-hosted"
+          },
+          {
+            "name": "Element (Matrix)",
+            "status": "Open-Source · Web"
+          },
+          {
+            "name": "Zulip",
+            "status": "Open-Source · Self-hosted"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "Slack",
+      "Mattermost",
+      "Element (Matrix)"
+    ]
+  }
+}

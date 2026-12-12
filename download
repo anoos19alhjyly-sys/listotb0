@@ -1,0 +1,25 @@
+# Listotb: canonical host, HTTPS, legacy URL redirects and clean PHP app routes
+Options -Indexes
+DirectoryIndex index.html index.php
+RewriteEngine On
+
+# Force the www hostname.
+RewriteCond %{HTTP_HOST} !^www\.listotb\.com$ [NC]
+RewriteRule ^ https://www.listotb.com%{REQUEST_URI} [R=301,L,NE]
+
+# Force HTTPS, including reverse-proxy hosting where X-Forwarded-Proto is set.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+RewriteRule ^ https://www.listotb.com%{REQUEST_URI} [R=301,L,NE]
+
+# Redirect legacy comparison URLs ending in .html to their current folder URL.
+# Only redirect when the matching destination page exists.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.+)\.html$ /$1/ [R=301,L,NC,NE]
+
+# Route application profile pages through the PHP data renderer.
+RewriteRule ^app/([a-z0-9-]+)/?$ app.php?slug=$1 [L,QSA,NC]
+
+# Serve a friendly 404 for genuinely missing URLs.
+ErrorDocument 404 /404.html

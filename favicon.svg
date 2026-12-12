@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Listotb icon">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset=".55" stop-color="#050812"/><stop offset="1" stop-color="#11101a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b2"/><stop offset=".24" stop-color="#d7a93f"/><stop offset=".52" stop-color="#fff0a3"/><stop offset=".76" stop-color="#b57a19"/><stop offset="1" stop-color="#ffe18a"/></linearGradient>
+  <linearGradient id="letter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52f2ff"/><stop offset=".38" stop-color="#0879ff"/><stop offset=".72" stop-color="#6244e8"/><stop offset="1" stop-color="#ff287f"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect x="10" y="10" width="492" height="492" rx="116" fill="url(#bg)"/>
+<rect x="12" y="12" width="488" height="488" rx="114" fill="none" stroke="url(#gold)" stroke-opacity=".68" stroke-width="5"/>
+<path d="M180 112 V311 Q180 374 243 374 H352" fill="none" stroke="#00040b" stroke-width="112" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M180 112 V311 Q180 374 243 374 H352" fill="none" stroke="url(#letter)" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 117 V248" fill="none" stroke="url(#shine)" stroke-width="22" stroke-linecap="round"/>
+<path d="M69 340 C105 190 265 105 390 153 C456 179 466 228 427 262 C400 286 360 297 318 303" fill="none" stroke="#6b460d" stroke-width="38" stroke-linecap="round" opacity=".42" filter="url(#shadow)"/>
+<path d="M69 333 C105 184 265 100 390 148 C456 174 466 223 427 257 C400 281 360 292 318 298" fill="none" stroke="url(#gold)" stroke-width="25" stroke-linecap="round"/>
+<path d="M75 330 C118 204 263 128 379 157" fill="none" stroke="#fff6d5" stroke-opacity=".78" stroke-width="4" stroke-linecap="round"/>
+<path d="M390 124 L401 148 L427 158 L401 168 L390 194 L380 168 L354 158 L380 148 Z" fill="url(#gold)"/>
+<circle cx="103" cy="399" r="5" fill="#f4c95d" opacity=".8"/>
+<circle cx="420" cy="378" r="4" fill="#f4c95d" opacity=".7"/>
+</svg>
