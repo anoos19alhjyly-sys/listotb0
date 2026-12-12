@@ -2,8 +2,12 @@
   "version": 2,
   "rewrites": [
     {
+      "source": "/assets/:path*",
+      "destination": "/:path*"
+    },
+    {
       "source": "/",
-      "destination": "/index.html"
+      "destination": "/index%20(69).html"
     }
   ]
 }
