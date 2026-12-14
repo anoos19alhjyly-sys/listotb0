@@ -4,6 +4,14 @@
     {
       "source": "/assets/:path*",
       "destination": "/:path*"
+    },
+    {
+      "source": "/app/:slug/",
+      "destination": "/api/app?slug=:slug"
+    },
+    {
+      "source": "/app/:slug",
+      "destination": "/api/app?slug=:slug"
     }
   ]
 }
