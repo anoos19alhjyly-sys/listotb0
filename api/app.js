@@ -1,5 +1,4 @@
-const fs = require("fs");
-const path = require("path");
+const allApps = require("../apps.json");
 
 const escapeHtml = (value) => String(value == null ? "" : value).replace(/[&<>"']/g, (ch) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -17,8 +16,6 @@ module.exports = (req, res) => {
       return res.end("<!doctype html><title>Not found | Listotb</title><h1>Page not found</h1><a href='/'>Return to Listotb</a>");
     }
 
-    const dataPath = path.join(process.cwd(), "apps.json");
-    const allApps = JSON.parse(fs.readFileSync(dataPath, "utf8"));
     const app = allApps[rawSlug];
     if (!app) {
       res.statusCode = 404;
