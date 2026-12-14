@@ -4,10 +4,6 @@
     {
       "source": "/assets/:path*",
       "destination": "/:path*"
-    },
-    {
-      "source": "/",
-      "destination": "/index%20(69).html"
     }
   ]
 }
